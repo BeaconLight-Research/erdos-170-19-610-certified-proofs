@@ -4,7 +4,7 @@
 
 ## Quick Facts
 - Author: Drew Garman <dru@drewgarman.dev>
-- Repository: https://github.com/idirectships/erdos-170-19-610-certified-proofs
+- Repository: https://github.com/BeaconLight-Research/erdos-170-19-610-certified-proofs
 - MSC2020: 05C35, 05C65, 05C15, 11B13, 68V20
 - Established Results:
   - Erdős #128: Universal triangle-free sparse-half bound beta(G) <= 2449/100000 (50,487 leaves), plus exact 1/50 bound on all weightings of Andrásfai A_3 and two-pentagon mixtures.
@@ -26,10 +26,10 @@
 - `CITATION.cff`: Machine-readable citation metadata.
 
 ## Related Repositories & Contact
-- 2027 Lean 4 Preprints Hub: https://github.com/idirectships/beaconlight-lean4-preprints-2027
+- 2027 Lean 4 Preprints Hub: https://github.com/BeaconLight-Research/beaconlight-lean4-preprints-2027
 - Solved Conjectures Monorepo: https://github.com/idirectships/solved-conjectures
-- Alan Lew Conjecture 1.5: https://github.com/idirectships/alan-lew-conjecture-1-5
-- General Relativity Black-Hole Theorems: https://github.com/idirectships/general-relativity-black-hole-theorems
-- Quantum Information & Discrete Geometry: https://github.com/idirectships/quantum-mub10-ame84-and-borsuk4
-- Spectral Graph & Simplicial Theorems: https://github.com/idirectships/spectral-graph-and-simplicial-theorems
-- Independent Validation / Peer Review: https://github.com/idirectships/erdos-170-19-610-certified-proofs/issues or dru@drewgarman.dev
+- Alan Lew Conjecture 1.5: https://github.com/BeaconLight-Research/alan-lew-conjecture-1-5
+- General Relativity Black-Hole Theorems: https://github.com/BeaconLight-Research/general-relativity-black-hole-theorems
+- Quantum Information & Discrete Geometry: https://github.com/BeaconLight-Research/quantum-mub10-ame84-and-borsuk4
+- Spectral Graph & Simplicial Theorems: https://github.com/BeaconLight-Research/spectral-graph-and-simplicial-theorems
+- Independent Validation / Peer Review: https://github.com/BeaconLight-Research/erdos-170-19-610-certified-proofs/issues or dru@drewgarman.dev

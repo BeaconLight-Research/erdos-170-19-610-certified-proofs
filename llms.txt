@@ -1,0 +1,35 @@
+# Machine-Checked Certificates and Lean 4 Formalizations for Open Erdős Problems
+
+> Independently audited exact-arithmetic certificates, Lean 4 formalizations, and manuscripts for partial-regime bounds on open Erdős problems #128, #170, #19, and #610.
+
+## Quick Facts
+- Author: Drew Garman <dru@drewgarman.dev>
+- Repository: https://github.com/idirectships/erdos-170-19-610-certified-proofs
+- MSC2020: 05C35, 05C65, 05C15, 11B13, 68V20
+- Established Results:
+  - Erdős #128: Universal triangle-free sparse-half bound beta(G) <= 2449/100000 (50,487 leaves), plus exact 1/50 bound on all weightings of Andrásfai A_3 and two-pentagon mixtures.
+  - Erdős #170: Asymptotic sparse-ruler upper bound limsup F(N)^2/N <= 2.898120045484704 < 2.90 (DOI: 10.5281/zenodo.24685555); unconditional variational constant bracket 2.434467256422 <= I_* <= 2.436776956562416... (DOI: 10.5281/zenodo.24693372); earlier 2.917307 milestone with Lean 4.36.0 checks (DOI: 10.5281/zenodo.24684277).
+  - Erdős #19 (EFL, n=13): Every 13-vertex linear hypergraph with max edge size >= 5 has chromatic index <= 13, reducing n=13 to max edge size <= 4 (DOI: 10.5281/zenodo.24679328).
+  - Erdős #610 (Clique Transversal): Lean 4.33.1 formalization across 6 modules, 19/19 leanchecker-verified declarations, standard axioms only (DOI: 10.5281/zenodo.24682042).
+- Honest Scope Boundary: Partial/sub-portion results; the full conjectures (#128 at 1/50, #170 exact limit, #19 for n=13 with max edge size <= 4, full #610) remain open.
+- One-Command Verification: `bash verify_all.sh`
+
+## Key Files & Directories
+- `README.md`: Verification matrix, exact statements, Zenodo DOIs, and replay commands.
+- `verify_all.sh`: Isolated `python3 -I -S` exact-arithmetic verifier runner with `--mutate` negative controls.
+- `erdos-128-sparse-half/`: Sparse-half bound and Andrásfai A_3 / two-pentagon certificates.
+- `erdos-170-variational-24367/`: Continuous autocorrelation variational constant bracket.
+- `erdos-170-sub-290/`: Sub-2.90 sparse ruler upper bound certificate.
+- `erdos-170-sparse-ruler/`: Earlier 2.917307 milestone with Lean 4.36.0 checks.
+- `erdos-19-n13/`: EFL n=13 max-edge-size >= 5 reduction (Python + C++17 replay).
+- `erdos-610-lean4/`: Lean 4.33.1 + `leanchecker` formalization of clique transversal bounds.
+- `CITATION.cff`: Machine-readable citation metadata.
+
+## Related Repositories & Contact
+- 2027 Lean 4 Preprints Hub: https://github.com/idirectships/beaconlight-lean4-preprints-2027
+- Solved Conjectures Monorepo: https://github.com/idirectships/solved-conjectures
+- Alan Lew Conjecture 1.5: https://github.com/idirectships/alan-lew-conjecture-1-5
+- General Relativity Black-Hole Theorems: https://github.com/idirectships/general-relativity-black-hole-theorems
+- Quantum Information & Discrete Geometry: https://github.com/idirectships/quantum-mub10-ame84-and-borsuk4
+- Spectral Graph & Simplicial Theorems: https://github.com/idirectships/spectral-graph-and-simplicial-theorems
+- Independent Validation / Peer Review: https://github.com/idirectships/erdos-170-19-610-certified-proofs/issues or dru@drewgarman.dev

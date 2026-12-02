@@ -56,3 +56,31 @@ bash verify_all.sh
   ```
 
 See each subdirectory's `VERIFY.md` for SHA-256 manifests, expected transcripts, and theorem locations.
+
+---
+
+## Quick Facts & Verification
+
+| Field | Value |
+|---|---|
+| **MSC2020** | `05C35` (Extremal graph theory), `05C65` (Hypergraphs), `05C15` (Graph/hypergraph coloring), `11B13` (Additive bases), `68V20` (Formalization of mathematics) |
+| **Target Problems** | Open Erdős problems `#128` (sparse half of triangle-free graphs), `#170` (sparse rulers / restricted difference bases & variational constant $I_*$), `#19` (Erdős–Faber–Lovász at $n=13$), and `#610` (clique transversal number) |
+| **Established Bounds** | `#128`: $\beta(G) \le 2449/100000$ + exact $1/50$ on weighted $A_3$ and two-pentagon mixtures; `#170`: $\limsup F(N)^2/N \le 2.898120045484704 < 2.90$ and $2.434467256422 \le I_* \le 2.436776956562416\ldots$; `#19`: $n=13$ reduced to max edge size $\le 4$; `#610`: Lean 4.33.1 formalization of $\sqrt{n}$ bound, triangle-free saving, and Lemma 7 counterexample |
+| **Scope Boundary** | All four problems are **partial-regime / sub-portion** results; the full conjectures (`#128` at $1/50$, `#170` exact limit, `#19` for $n=13$ with max edge size $\le 4$, and full `#610`) remain open |
+| **Formal & Exact Verification** | Isolated stdlib Python (`python3 -I -S`, zero floats, `--mutate` negative controls), C++17 full replay (`#19`), and Lean 4.33.1 / 4.36.0 (`#610`, `#170`, `0 sorry`, `0 native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}`) |
+| **One-Command Check** | `bash verify_all.sh` |
+
+---
+
+## For Mathematicians & Referees — Independent Validation
+
+Independent verification, certificate audits, and counterexample reports are welcomed.
+
+- **Report issues or counterexamples:** Open a [GitHub Issue](https://github.com/idirectships/erdos-170-19-610-certified-proofs/issues) or email **Drew Garman** at `dru@drewgarman.dev`.
+- **2027 Lean 4 Preprints Hub:** [idirectships/beaconlight-lean4-preprints-2027](https://github.com/idirectships/beaconlight-lean4-preprints-2027)
+- **Sibling Mathematical Repositories:**
+  - [idirectships/solved-conjectures](https://github.com/idirectships/solved-conjectures) — Archival monorepo across 51 open-problem bundles
+  - [idirectships/alan-lew-conjecture-1-5](https://github.com/idirectships/alan-lew-conjecture-1-5) — Alan Lew's Conjecture 1.5 (Lean 4.33.1 + 12 exact certificates)
+  - [idirectships/spectral-graph-and-simplicial-theorems](https://github.com/idirectships/spectral-graph-and-simplicial-theorems) — Spectral graph, simplicial, and Steklov theorems
+  - [idirectships/general-relativity-black-hole-theorems](https://github.com/idirectships/general-relativity-black-hole-theorems) — 15 black-hole theorems in mathematical general relativity
+  - [idirectships/quantum-mub10-ame84-and-borsuk4](https://github.com/idirectships/quantum-mub10-ame84-and-borsuk4) — Discrete geometry (Borsuk $d=4,5,6$), quantum information (`AME(8,4)`, $\mathbb{C}^{10}$ MUBs), and $\mathrm{CAT}(0)$ tensor rank

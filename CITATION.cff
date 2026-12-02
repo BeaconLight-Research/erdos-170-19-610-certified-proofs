@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these certificates, formalizations, or manuscripts, please cite this repository as below."
+title: "Machine-Checked Certificates and Lean 4 Formalizations for Open Erdős Problems (#128, #170, #19, #610)"
+type: software
+authors:
+  - family-names: "Garman"
+    given-names: "Drew"
+    email: "dru@drewgarman.dev"
+    affiliation: "BeaconLight Research / iDirect Ships"
+repository-code: "https://github.com/idirectships/erdos-170-19-610-certified-proofs"
+url: "https://github.com/idirectships/erdos-170-19-610-certified-proofs"
+license: "MIT"
+date-released: "2026-11-30"
+keywords:
+  - "Erdos problems"
+  - "Erdos 128"
+  - "Erdos 170"
+  - "Erdos-Faber-Lovasz"
+  - "clique transversal"
+  - "sparse rulers"
+  - "Lean 4"
+  - "formal verification"
+  - "exact arithmetic"
